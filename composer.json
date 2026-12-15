@@ -18,7 +18,7 @@
     "require": {
         "php": "^7.4 || ^8.0",
         "ext-json": "*",
-        "flightphp/core": "^3.18"
+        "flightphp/core": "^3.19"
     },
     "require-dev": {
         "flightphp/tracy-extensions": "^0.3",

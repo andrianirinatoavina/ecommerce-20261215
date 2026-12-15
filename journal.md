@@ -21,13 +21,13 @@
 | Dylan | 15/12/26 | 16:33 | 16:37 | B4.2 : `AdminProduitController`, vues `liste.php` et `formulaire.php` (ajout et liste) |
 | Toavina | 15/12/26 | 16:37 | 16:39 | A3 : fiche produit (`trouverParId`, `listerPhotos`, vue `fiche.php`, `notFound`) |
 | Dylan | 15/12/26 | 16:37 | 16:39 | B5 : modification d'un produit (même formulaire prérempli) |
-| Les deux | 15/12/26 |  |  | Fusion dans `main` : après A3 et B5 |
-| Toavina | 15/12/26 |  |  | A7a.1 : `CategorieAdminModel` et `AdminCategorieController` |
-| Dylan | 15/12/26 |  |  | B6.1 : suppression en POST avec confirmation |
-| Toavina | 15/12/26 |  |  | A7a.2 : vues admin catégories et blocage si la catégorie contient des produits |
-| Dylan | 15/12/26 |  |  | B6.2 : photos multiples (`photos[]`) et suppression des fichiers |
-| Dylan | 15/12/26 |  |  | B7b : validations produit (`Validateur.php`, messages d'erreur, valeurs conservées) |
-| Les deux | 15/12/26 |  |  | Tests croisés, `shop.db` final, fusion finale |
+| Les deux | 15/12/26 | 16:38 | 16:40 | Fusion dans `main` : après A3 et B5 |
+| Toavina | 15/12/26 | 16:39 | 16:43 | A7a.1 : `CategorieAdminModel` et `AdminCategorieController` |
+| Dylan | 15/12/26 | 16:40 | 16:45 | B6.1 : suppression en POST avec confirmation |
+| Toavina | 15/12/26 | 16:41 | 16:47 | A7a.2 : vues admin catégories et blocage si la catégorie contient des produits |
+| Dylan | 15/12/26 | 16:44 | 16:48 | B6.2 : photos multiples (`photos[]`) et suppression des fichiers |
+| Dylan | 15/12/26 | 16:44 | 16:49 | B7b : validations produit (`Validateur.php`, messages d'erreur, valeurs conservées) |
+| Les deux | 15/12/26 | 16:44 | 16:50 | Tests croisés, `shop.db` final, fusion finale |
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |

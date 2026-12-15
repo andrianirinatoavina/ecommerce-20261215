@@ -1,46 +1,9 @@
-<!DOCTYPE html>
-<html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title><?= $titre ?? 'Hexashop' ?></title>
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="/assets/css/font-awesome.css">
-    <link rel="stylesheet" href="/assets/css/templatemo-hexashop.css">
-    <link rel="stylesheet" href="/assets/css/owl-carousel.css">
-    <link rel="stylesheet" href="/assets/css/lightbox.css">
-</head>
-
-<body>
-
-    <!-- Header -->
-    <?= $header ?>
-
-    <!-- Contenu de la page -->
-    <?= $contenu ?>
-
-    <!-- Footer -->
-    <?= $footer ?>
-
-    <!-- JavaScript -->
-    <script src="/assets/js/jquery-2.1.0.min.js"></script>
-    <script src="/assets/js/popper.js"></script>
-    <script src="/assets/js/bootstrap.min.js"></script>
-    <script src="/assets/js/owl-carousel.js"></script>
-    <script src="/assets/js/accordions.js"></script>
-    <script src="/assets/js/datepicker.js"></script>
-    <script src="/assets/js/scrollreveal.min.js"></script>
-    <script src="/assets/js/waypoints.min.js"></script>
-    <script src="/assets/js/jquery.counterup.min.js"></script>
-    <script src="/assets/js/imgfix.min.js"></script>
-    <script src="/assets/js/slick.js"></script>
-    <script src="/assets/js/lightbox.js"></script>
-    <script src="/assets/js/isotope.js"></script>
-    <script src="/assets/js/custom.js"></script>
-
-</body>
-</html>
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?= e($titre ?? 'Hexashop') ?></title>
+<link rel="stylesheet" href="/assets/css/bootstrap.min.css"><link rel="stylesheet" href="/assets/css/font-awesome.css"><link rel="stylesheet" href="/assets/css/templatemo-hexashop.css"><link rel="stylesheet" href="/assets/css/owl-carousel.css"><link rel="stylesheet" href="/assets/css/lightbox.css">
+<style>.admin-wrap{padding:70px 0;min-height:55vh}.admin-card{background:#fff;border:1px solid #eee;border-radius:8px;padding:24px;margin-bottom:20px}.admin-nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}.admin-nav a,.btn-main{background:#222;color:#fff;padding:10px 16px;border-radius:4px;text-decoration:none;border:0}.admin-nav a:hover,.btn-main:hover{background:#777;color:#fff}.product-card img{width:100%;height:260px;object-fit:cover}.stars{color:#f5a623}.flash{max-width:1140px;margin:20px auto 0}.form-control{margin-bottom:12px}.table td,.table th{vertical-align:middle}.thumb{width:65px;height:65px;object-fit:cover;margin:3px}.hero-simple{padding:90px 0;background:#eee;text-align:center}.site-footer{padding:30px;text-align:center;background:#222;color:#fff}</style></head><body>
+<?= $header ?? '' ?>
+<?php if(!empty($flash)): ?><div class="alert alert-<?= e($flash['type']) ?> flash"><?= e($flash['message']) ?></div><?php endif; ?>
+<?= $contenu ?? '' ?>
+<?= $footer ?? '' ?>
+<script src="/assets/js/jquery-2.1.0.min.js"></script><script src="/assets/js/bootstrap.min.js"></script><script src="/assets/js/owl-carousel.js"></script><script src="/assets/js/accordions.js"></script><script src="/assets/js/scrollreveal.min.js"></script><script src="/assets/js/waypoints.min.js"></script><script src="/assets/js/jquery.counterup.min.js"></script><script src="/assets/js/imgfix.min.js"></script><script src="/assets/js/custom.js"></script><script src="/assets/js/quantity.js"></script>
+</body></html>

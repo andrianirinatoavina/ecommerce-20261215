@@ -1,10 +1,4 @@
-<section class="main-banner">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <h1>Bienvenue sur Hexashop</h1>
-                <p>Découvrez notre collection.</p>
-            </div>
-        </div>
-    </div>
-</section>
+<section class="main-banner"><div class="container"><div class="row"><div class="col-lg-6"><div class="left-content"><div class="thumb"><div class="inner-content"><h4>Bienvenue chez Hexashop</h4><span>Une boutique dynamique propulsée par FlightPHP</span></div><img src="/assets/images/left-banner-image.jpg" alt="Collection"></div></div></div><div class="col-lg-6"><div class="right-content"><div class="row"><div class="col-lg-6"><div class="right-first-image"><div class="thumb"><div class="inner"><h4>Men's</h4><span>Collection homme</span></div><img src="/assets/images/men-01.jpg"></div></div></div><div class="col-lg-6"><div class="right-first-image"><div class="thumb"><div class="inner"><h4>Women's</h4><span>Collection femme</span></div><img src="/assets/images/women-01.jpg"></div></div></div><div class="col-lg-6"><div class="right-first-image"><div class="thumb"><div class="inner"><h4>Kid's</h4><span>Collection enfant</span></div><img src="/assets/images/kid-01.jpg"></div></div></div><div class="col-lg-6"><div class="right-first-image"><div class="thumb"><div class="inner"><h4>Découvrir</h4><span>Nos nouveautés</span></div><img src="/assets/images/baner-right-image-04.jpg"></div></div></div></div></div></div></div></div></section>
+<?php foreach($categories as $cat): $items=$featured[$cat['id']] ?? []; ?>
+<section class="section" id="<?= (int)$cat['id'] ?>"><div class="container"><div class="row"><div class="col-lg-6"><div class="section-heading"><h2><?= e($cat['nom']) ?> Latest</h2><span>Découvrez notre sélection.</span></div></div></div><div class="row"><?php foreach($items as $p): ?><div class="col-lg-4"><div class="item product-card"><div class="thumb"><a href="/produit/<?= (int)$p['id'] ?>"><img src="<?= e(image_url($p['photo'])) ?>" alt="<?= e($p['nom']) ?>"></a></div><div class="down-content"><h4><a href="/produit/<?= (int)$p['id'] ?>"><?= e($p['nom']) ?></a></h4><span><?= number_format((float)$p['prix'],0,',',' ') ?> Ar</span><ul class="stars"><?php for($i=0;$i<(int)$p['note'];$i++): ?><li class="fa fa-star"></li><?php endfor; ?></ul></div></div></div><?php endforeach; ?></div><p><a class="btn-main" href="/categorie/<?= (int)$cat['id'] ?>">Voir toute la collection</a></p></div></section>
+<?php endforeach; ?>

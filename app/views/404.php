@@ -1,0 +1,1 @@
+<section class="admin-wrap"><div class="container"><h1>Page introuvable</h1><p>La page demandée n'existe pas.</p><a class="btn-main" href="/">Retour à l'accueil</a></div></section>
