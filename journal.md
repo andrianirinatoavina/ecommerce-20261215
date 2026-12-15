@@ -4,7 +4,7 @@
 
 | Personne | Date | Heure de début | Heure de fin | Tâche |
 | --- | --- | --- | --- | --- |
-| Toavina | 15/12/26 |  |  | A0.1 : copier `assets/` dans `public/assets/` |
+| Toavina | 15/12/26 | 16:06 | 16:09 | A0.1 : copier `assets/` dans `public/assets/` |
 | Dylan | 15/12/26 |  |  | B0.1 : créer `sql/schema.sql` (3 tables et données de test) |
 | Toavina | 15/12/26 |  |  | A0.2 : créer `layout.php`, `header.php`, `footer.php` (chemins `/assets/...`) |
 | Dylan | 15/12/26 |  |  | B0.2 : copier les images du seed dans `public/uploads/` et créer `.gitignore` |
