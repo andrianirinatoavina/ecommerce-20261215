@@ -1,0 +1,33 @@
+## Journalisation des tâches
+
+# Journal de travail
+
+| Personne | Date | Heure de début | Heure de fin | Tâche |
+| --- | --- | --- | --- | --- |
+| Toavina | 15/12/26 |  |  | A0.1 : copier `assets/` dans `public/assets/` |
+| Dylan | 15/12/26 |  |  | B0.1 : créer `sql/schema.sql` (3 tables et données de test) |
+| Toavina | 15/12/26 |  |  | A0.2 : créer `layout.php`, `header.php`, `footer.php` (chemins `/assets/...`) |
+| Dylan | 15/12/26 |  |  | B0.2 : copier les images du seed dans `public/uploads/` et créer `.gitignore` |
+| Toavina | 15/12/26 |  |  | A0.3 : créer `app/Utils/Vue.php` (`Vue::page()`) |
+| Dylan | 15/12/26 |  |  | B0.3 : créer `Database.php` et `Flash.php` |
+| Toavina | 15/12/26 |  |  | A0.4 : adapter la CSP (Google Fonts) et le nonce du script inline |
+| Dylan | 15/12/26 |  |  | B0.4 : créer `AdminVue.php` et `admin/layout.php` |
+| Toavina | 15/12/26 |  |  | A0.5 : modifier `routes.php` et créer les fichiers de routes vides |
+| Dylan | 15/12/26 |  |  | B0.5 : créer `public/assets/js/admin.js` (confirmation de suppression) |
+| Les deux | 15/12/26 |  |  | Fusion dans `main` : après le socle (A0 + B0) |
+| Toavina | 15/12/26 |  |  | A1 : `CategorieModel` et menu du header en boucle |
+| Dylan | 15/12/26 |  |  | B4.1 : `ProduitAdminModel`, `PhotoProduitModel`, `Upload.php` |
+| Toavina | 15/12/26 |  |  | A2 : `ProduitModel::listerParCategorie`, `CatalogueController`, `AccueilController`, vues `accueil.php` et `produits.php` |
+| Dylan | 15/12/26 |  |  | B4.2 : `AdminProduitController`, vues `liste.php` et `formulaire.php` (ajout et liste) |
+| Toavina | 15/12/26 |  |  | A3 : fiche produit (`trouverParId`, `listerPhotos`, vue `fiche.php`, `notFound`) |
+| Dylan | 15/12/26 |  |  | B5 : modification d'un produit (même formulaire prérempli) |
+| Les deux | 15/12/26 |  |  | Fusion dans `main` : après A3 et B5 |
+| Toavina | 15/12/26 |  |  | A7a.1 : `CategorieAdminModel` et `AdminCategorieController` |
+| Dylan | 15/12/26 |  |  | B6.1 : suppression en POST avec confirmation |
+| Toavina | 15/12/26 |  |  | A7a.2 : vues admin catégories et blocage si la catégorie contient des produits |
+| Dylan | 15/12/26 |  |  | B6.2 : photos multiples (`photos[]`) et suppression des fichiers |
+| Dylan | 15/12/26 |  |  | B7b : validations produit (`Validateur.php`, messages d'erreur, valeurs conservées) |
+| Les deux | 15/12/26 |  |  | Tests croisés, `shop.db` final, fusion finale |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
