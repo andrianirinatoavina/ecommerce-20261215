@@ -12,9 +12,9 @@
 | Dylan | 15/12/26 | 16:19 | 16:25 | B0.3 : créer `Database.php` et `Flash.php` |
 | Toavina | 15/12/26 | 16:20 | 16:25 | A0.4 : adapter la CSP (Google Fonts) et le nonce du script inline |
 | Dylan | 15/12/26 | 16:22 | 16:26 | B0.4 : créer `AdminVue.php` et `admin/layout.php` |
-| Toavina | 15/12/26 |  |  | A0.5 : modifier `routes.php` et créer les fichiers de routes vides |
-| Dylan | 15/12/26 |  |  | B0.5 : créer `public/assets/js/admin.js` (confirmation de suppression) |
-| Les deux | 15/12/26 |  |  | Fusion dans `main` : après le socle (A0 + B0) |
+| Toavina | 15/12/26 | 16:25 | 16:28 | A0.5 : modifier `routes.php` et créer les fichiers de routes vides |
+| Dylan | 15/12/26 | 16:25 | 16:28 | B0.5 : créer `public/assets/js/admin.js` (confirmation de suppression) |
+| Les deux | 15/12/26 | 16:30 | 16: | Fusion dans `main` : après le socle (A0 + B0) |
 | Toavina | 15/12/26 |  |  | A1 : `CategorieModel` et menu du header en boucle |
 | Dylan | 15/12/26 |  |  | B4.1 : `ProduitAdminModel`, `PhotoProduitModel`, `Upload.php` |
 | Toavina | 15/12/26 |  |  | A2 : `ProduitModel::listerParCategorie`, `CatalogueController`, `AccueilController`, vues `accueil.php` et `produits.php` |
