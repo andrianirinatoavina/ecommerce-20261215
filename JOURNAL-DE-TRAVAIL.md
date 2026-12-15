@@ -32,7 +32,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 | --- | --- | --- | --- | --- | --- |
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Toavina | Claude | A faire |  |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Toavina | Claude | Fait | 521ac7fdf4b6cd4660076e1e4458bd0b153cc989 |
 | 1 | Table `categorie`, menu issu de la base | Dylan | Claude | A faire |  |
 | 2 | Table `produit`, liste des produits d'une catégorie | Toavina | Claude | A faire |  |
 | 3 | Fiche produit | Dylan | Claude | A faire |  |
