@@ -33,9 +33,9 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 | --- | --- | --- | --- | --- | --- |
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Toavina | Claude | Fait | 521ac7fdf4b6cd4660076e1e4458bd0b153cc989 |
-| 1 | Table `categorie`, menu issu de la base | Dylan | Claude | A faire |  |
-| 2 | Table `produit`, liste des produits d'une catégorie | Toavina | Claude | A faire |  |
-| 3 | Fiche produit | Dylan | Claude | A faire |  |
+| 1 | Table `categorie`, menu issu de la base | Dylan | Claude | Fait | 342bb1613879f0c98e0e93f58e4a681667a42df0 |
+| 2 | Table `produit`, liste des produits d'une catégorie | Toavina | Claude | Fait | 665b2ce7024d8efed1e3015b5a683d3be64ab671 |
+| 3 | Fiche produit | Dylan | Claude | Fait | 91819bb234263cb6ced41161461a04bba59ae82 |
 | 4 | Backoffice : ajout et liste | Toavina | Claude | A faire |  |
 | 5 | Backoffice : modification | Dylan | Claude | A faire |  |
 | 6 | Backoffice : suppression, photos multiples | Toavina | Claude | A faire |  |

@@ -5,13 +5,13 @@
 | Personne | Date | Heure de début | Heure de fin | Tâche |
 | --- | --- | --- | --- | --- |
 | Toavina | 15/12/26 | 16:06 | 16:09 | A0.1 : copier `assets/` dans `public/assets/` |
-| Dylan | 15/12/26 |  |  | B0.1 : créer `sql/schema.sql` (3 tables et données de test) |
-| Toavina | 15/12/26 |  |  | A0.2 : créer `layout.php`, `header.php`, `footer.php` (chemins `/assets/...`) |
-| Dylan | 15/12/26 |  |  | B0.2 : copier les images du seed dans `public/uploads/` et créer `.gitignore` |
-| Toavina | 15/12/26 |  |  | A0.3 : créer `app/Utils/Vue.php` (`Vue::page()`) |
-| Dylan | 15/12/26 |  |  | B0.3 : créer `Database.php` et `Flash.php` |
-| Toavina | 15/12/26 |  |  | A0.4 : adapter la CSP (Google Fonts) et le nonce du script inline |
-| Dylan | 15/12/26 |  |  | B0.4 : créer `AdminVue.php` et `admin/layout.php` |
+| Dylan | 15/12/26 | 16:10 | 16:11 | B0.1 : créer `sql/schema.sql` (3 tables et données de test) |
+| Toavina | 15/12/26 | 16:15 | 16:23 | A0.2 : créer `layout.php`, `header.php`, `footer.php` (chemins `/assets/...`) |
+| Dylan | 15/12/26 | 16:15 | 16:23 | B0.2 : copier les images du seed dans `public/uploads/` et créer `.gitignore` |
+| Toavina | 15/12/26 | 16:18 | 16:24 | A0.3 : créer `app/Utils/Vue.php` (`Vue::page()`) |
+| Dylan | 15/12/26 | 16:19 | 16:25 | B0.3 : créer `Database.php` et `Flash.php` |
+| Toavina | 15/12/26 | 16:20 | 16:25 | A0.4 : adapter la CSP (Google Fonts) et le nonce du script inline |
+| Dylan | 15/12/26 | 16:22 | 16:26 | B0.4 : créer `AdminVue.php` et `admin/layout.php` |
 | Toavina | 15/12/26 |  |  | A0.5 : modifier `routes.php` et créer les fichiers de routes vides |
 | Dylan | 15/12/26 |  |  | B0.5 : créer `public/assets/js/admin.js` (confirmation de suppression) |
 | Les deux | 15/12/26 |  |  | Fusion dans `main` : après le socle (A0 + B0) |
