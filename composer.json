@@ -1,0 +1,43 @@
+{
+    "name": "flightphp/simple-mvc",
+    "description": "A simple MVC application built on FlightPHP with native PHP views",
+    "keywords": [
+        "php",
+        "mvc",
+        "flightphp"
+    ],
+    "homepage": "https://docs.flightphp.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "n0nag0n",
+            "email": "n0nag0n@sky-9.com",
+            "role": "lead"
+        }
+    ],
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "ext-json": "*",
+        "flightphp/core": "^3.18"
+    },
+    "require-dev": {
+        "flightphp/tracy-extensions": "^0.3",
+        "phpstan/phpstan": "^1.12",
+        "tracy/tracy": "^2.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "config": {
+        "process-timeout": 0,
+        "sort-packages": true
+    },
+    "scripts": {
+        "start": "@php -S localhost:8000 -t public",
+        "analyse": "phpstan analyse --memory-limit=512M",
+        "phpstan": "@analyse",
+        "check": "@analyse"
+    }
+}
