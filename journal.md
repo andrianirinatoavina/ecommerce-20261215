@@ -14,13 +14,13 @@
 | Dylan | 15/12/26 | 16:22 | 16:26 | B0.4 : créer `AdminVue.php` et `admin/layout.php` |
 | Toavina | 15/12/26 | 16:25 | 16:28 | A0.5 : modifier `routes.php` et créer les fichiers de routes vides |
 | Dylan | 15/12/26 | 16:25 | 16:28 | B0.5 : créer `public/assets/js/admin.js` (confirmation de suppression) |
-| Les deux | 15/12/26 | 16:30 | 16: | Fusion dans `main` : après le socle (A0 + B0) |
-| Toavina | 15/12/26 |  |  | A1 : `CategorieModel` et menu du header en boucle |
-| Dylan | 15/12/26 |  |  | B4.1 : `ProduitAdminModel`, `PhotoProduitModel`, `Upload.php` |
-| Toavina | 15/12/26 |  |  | A2 : `ProduitModel::listerParCategorie`, `CatalogueController`, `AccueilController`, vues `accueil.php` et `produits.php` |
-| Dylan | 15/12/26 |  |  | B4.2 : `AdminProduitController`, vues `liste.php` et `formulaire.php` (ajout et liste) |
-| Toavina | 15/12/26 |  |  | A3 : fiche produit (`trouverParId`, `listerPhotos`, vue `fiche.php`, `notFound`) |
-| Dylan | 15/12/26 |  |  | B5 : modification d'un produit (même formulaire prérempli) |
+| Les deux | 15/12/26 | 16:30 | 16:31 | Fusion dans `main` : après le socle (A0 + B0) |
+| Toavina | 15/12/26 | 16:30 | 16:33 | A1 : `CategorieModel` et menu du header en boucle |
+| Dylan | 15/12/26 | 16:30 | 16:34 | B4.1 : `ProduitAdminModel`, `PhotoProduitModel`, `Upload.php` |
+| Toavina | 15/12/26 | 16:30 | 16:36 | A2 : `ProduitModel::listerParCategorie`, `CatalogueController`, `AccueilController`, vues `accueil.php` et `produits.php` |
+| Dylan | 15/12/26 | 16:33 | 16:37 | B4.2 : `AdminProduitController`, vues `liste.php` et `formulaire.php` (ajout et liste) |
+| Toavina | 15/12/26 | 16:37 | 16:39 | A3 : fiche produit (`trouverParId`, `listerPhotos`, vue `fiche.php`, `notFound`) |
+| Dylan | 15/12/26 | 16:37 | 16:39 | B5 : modification d'un produit (même formulaire prérempli) |
 | Les deux | 15/12/26 |  |  | Fusion dans `main` : après A3 et B5 |
 | Toavina | 15/12/26 |  |  | A7a.1 : `CategorieAdminModel` et `AdminCategorieController` |
 | Dylan | 15/12/26 |  |  | B6.1 : suppression en POST avec confirmation |
