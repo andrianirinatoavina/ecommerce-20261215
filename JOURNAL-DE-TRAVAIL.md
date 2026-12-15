@@ -39,7 +39,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | 4 | Backoffice : ajout et liste | Toavina | Claude | fait | 566a20810996fabbb83f7a3c37d329725e9d9b7 |
 | 5 | Backoffice : modification | Dylan | Claude | fait | c2e8f86c8deecc3ac7971eb3be37df8d4c7e9036 |
 | 6 | Backoffice : suppression, photos multiples | Toavina | Claude | fait | 512dd772db358359882bef8471507f09fe64af11 |
-| 7 | CRUD catégorie, validations | Dylan | Claude | fait |  |
+| 7 | CRUD catégorie, validations | Dylan | Claude | fait | ab85417c72b430b3d4e37335e3970160ac693da6 |
 
 ---
 
